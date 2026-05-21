@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7fb;
+    color: #1e293b;
+}
+
+.custom-navbar{
+    background: linear-gradient(90deg,#4f46e5,#7c3aed);
+    padding: 14px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.navbar-brand{
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.navbar .btn{
+    border-radius: 10px;
+    padding: 8px 18px;
+    font-weight: 500;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7fb;
+}
+
+.bg-dark{
+    background:
+    linear-gradient(135deg,#4338ca,#7e22ce) !important;
+}
+
+@keyframes float{
+
+    0%{
+        transform: translateY(0px);
+    }
+
+    50%{
+        transform: translateY(-15px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+
+}
+
+.feature-modern{
+
+    transition: 0.35s ease;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.feature-modern:hover{
+
+    transform: translateY(-12px);
+
+}
+
+.feature-circle{
+
+    width: 85px;
+    height: 85px;
+
+    border-radius: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    font-size: 35px;
+
+}
+
+.feature-badge{
+
+    background: #eef2ff;
+
+    color: #4338ca;
+
+    padding: 8px 18px;
+
+    border-radius: 50px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+.feature-badge-dark{
+
+    background: rgba(255,255,255,0.15);
+
+    color: white;
+
+    padding: 8px 18px;
+
+    border-radius: 50px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+.auth-body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+    linear-gradient(135deg,#4f46e5,#9333ea);
+}
+
+.auth-card{
+    width: 100%;
+    max-width: 430px;
+    padding: 40px;
+    border-radius: 24px;
+
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(12px);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+
+    color: white;
+}
+
+.auth-card h2{
+    font-weight: 700;
+}
+
+.auth-card .form-control{
+    border-radius: 12px;
+    padding: 12px;
+    border: none;
+}
+
+.auth-card .btn{
+    border-radius: 12px;
+    padding: 10px;
+    font-weight: 600;
+}
+
+.modern-card{
+    border: none;
+    border-radius: 22px;
+    overflow: hidden;
+    background: white;
+    transition: 0.35s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.modern-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(79,70,229,0.15);
+}
+
+.card-img-top{
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-body{
+    padding: 24px;
+}
+
+.card-body h5{
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.card-body p{
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 90px;
+}
+
+.card-body .btn-primary{
+    background: linear-gradient(90deg,#4f46e5,#7c3aed);
+    border: none;
+    border-radius: 12px;
+    padding: 10px;
+    width: 100%;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.card-body .btn-primary:hover{
+    transform: scale(1.02);
+}
+
+.sidebar{
+    width: 250px;
+    min-height: 100vh;
+    background: linear-gradient(180deg,#4f46e5,#7c3aed);
+    padding: 25px;
+    color: white;
+
+    box-shadow: 4px 0 20px rgba(0,0,0,0.08);
+}
+
+.sidebar h3{
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.sidebar a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 14px 0;
+    padding: 12px 14px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover{
+    background: rgba(255,255,255,0.15);
+    padding-left: 20px;
+}
+
+@media(max-width:992px){
+
+    .hero-title{
+        font-size: 42px;
+    }
+
+    .hero-info{
+        gap: 25px;
+    }
+
+    .hero-image{
+        margin-top: 50px;
+        max-width: 350px;
+    }
+
+}
+
+    .tag-modern{
+        display: inline-block;
+        padding: 8px 18px;
+        border-radius: 50px;
+        font-size: 14px;
+        font-weight: 600;
+        background: #eff6ff;
+        color: #2563eb;
+    }
+
+    .tag-dark{
+        background: rgba(255,255,255,0.1);
+        color: #facc15;
+    }
+
+       .icon-modern{
+        width: 80px;
+        height: 80px;
+        border-radius: 25px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 35px;
+        color: white;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+        .feature-dark{
+        background: linear-gradient(135deg,#111827,#1e293b);
+        color: white;
+    }
+
+    
+
+
+
+
+
+
+
+/* HERO MODERN */
+
+
+
+
+
+/* CTA */
+
+/* FOOTER */
+
+
+
+/* RESPONSIVE */
+
